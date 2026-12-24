@@ -1,5 +1,5 @@
 {% set name = "model_bakery" %}
-{% set version = "1.25.1" %}
+{% set version = "1.26.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 7bc5a94e5383bc3854a144362fe8e4237d33fd24fde0f935ab5a02c0f65358c9
+  sha256: 945d1776d1f687caa2255fd230ae7ff3ff629764e7cf6f2a14612af28fb5a695
 
 build:
   noarch: python
